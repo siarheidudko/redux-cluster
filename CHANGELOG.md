@@ -1,3 +1,8 @@
+# 2.0.110 / 2026-12-18
+
+### :tada: Enhancements
+- Updated dependencies: @sergdudko/objectstream, @typescript-eslint/eslint-plugin, @typescript-eslint/parser, tsx
+
 # 2.0.109 / 2026-12-11
 
 ### :tada: Enhancements
