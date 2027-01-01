@@ -93,18 +93,18 @@
   },
   "homepage": "https://github.com/siarheidudko/redux-cluster#readme",
   "dependencies": {
-    "@sergdudko/objectstream": "^4.0.64",
-    "protoobject": "^2.1.56",
+    "@sergdudko/objectstream": "^4.0.66",
+    "protoobject": "^2.2.1",
     "redux": "^5.0.1"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/node": "^25.2.2",
-    "@typescript-eslint/eslint-plugin": "^8.77.0",
-    "@typescript-eslint/parser": "^8.77.0",
+    "@typescript-eslint/eslint-plugin": "^8.79.0",
+    "@typescript-eslint/parser": "^8.79.0",
     "eslint": "^10.17.0",
     "ts-node": "^10.9.2",
-    "tsx": "^4.23.16",
+    "tsx": "^4.23.18",
     "typescript": "^5.9.3"
   },
   "engines": {
